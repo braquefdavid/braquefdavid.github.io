@@ -1,0 +1,931 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>催眠狂想曲-明星篇_舞台视觉与剧情解析_沉浸式光影体验</title>
+<meta name="description" content="催眠狂想曲-明星篇官网，详解舞台视觉、剧情脉络与观众互动设计，呈现沉浸式光影演出与明星阵容创作幕后，附观演指南与常见问答。">
+<meta name="keywords" content="催眠狂想曲-明星篇, 舞台视觉, 沉浸式演出, 明星阵容, 剧情解析">
+<meta name="author" content="催眠狂想曲-明星篇">
+<meta property="og:title" content="催眠狂想曲-明星篇_舞台视觉与剧情解析">
+<meta property="og:description" content="沉浸式光影舞台演出，多重视角解读剧情脉络与明星阵容，附观演指南。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<meta name="theme-color" content="#1b2a4a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#141c2e;
+  --ink-2:#3a465e;
+  --brand:#1b2a4a;
+  --brand-2:#2f4b7c;
+  --accent:#e0a33e;
+  --accent-2:#f2c46b;
+  --paper:#f4f6fb;
+  --paper-2:#e9edf6;
+  --line:#d3dae8;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(20,28,46,.12);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.85;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;font-weight:700;letter-spacing:.2px}
+h2{font-size:clamp(1.5rem,1.1rem + 1.4vw,2.2rem);margin:0 0 .6rem}
+h3{font-size:clamp(1.08rem,1rem + .4vw,1.3rem);margin:0 0 .5rem}
+p{margin:0 0 1rem}
+.wrap{width:min(100% - 2.2rem,var(--max));margin-inline:auto}
+.sec{padding:clamp(2.6rem,5vw,4.6rem) 0}
+.sec-head{margin-bottom:1.8rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--brand-2);background:rgba(47,75,124,.1);padding:.28rem .7rem;border-radius:99px;
+  margin-bottom:.7rem;
+}
+.lead{color:var(--ink-2);max-width:62ch}
+
+/* header */
+.site-head{
+  position:sticky;top:0;z-index:50;
+  background:rgba(27,42,74,.94);
+  backdrop-filter:blur(10px);
+  color:#eef2fa;
+  border-bottom:1px solid rgba(255,255,255,.12);
+}
+.nav-bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;position:relative}
+.logo{
+  font-size:1.06rem;font-weight:800;letter-spacing:.5px;white-space:nowrap;
+  display:flex;align-items:center;gap:.55rem;
+}
+.logo .dot{width:.72rem;height:.72rem;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(224,163,62,.25)}
+.nav-toggle{
+  margin-left:auto;display:none;background:transparent;border:1px solid rgba(255,255,255,.35);
+  color:#fff;border-radius:10px;padding:.4rem .7rem;font-size:1rem;cursor:pointer;
+}
+.nav-links{display:flex;gap:.35rem;margin-left:auto;list-style:none;padding:0;margin-block:0}
+.nav-links a{
+  display:block;padding:.45rem .72rem;border-radius:9px;font-size:.94rem;color:#dbe4f4;
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:rgba(255,255,255,.14);color:#fff;outline:none}
+.nav-links a.active{background:var(--accent);color:#241a06;font-weight:700}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#101a30 0%,#1b2a4a 45%,#2f4b7c 100%);
+}
+.hero::before{
+  content:"";position:absolute;inset:0;
+  background:
+    radial-gradient(circle at 78% 18%,rgba(224,163,62,.32),transparent 46%),
+    radial-gradient(circle at 12% 82%,rgba(95,150,255,.28),transparent 50%);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;
+  align-items:center;padding:clamp(2.6rem,6vw,5rem) 0;
+}
+.hero h1{font-size:clamp(1.9rem,1.3rem + 2.6vw,3.1rem);margin:0 0 .8rem}
+.hero p{color:#d7e0f2;max-width:56ch}
+.hero-visual{
+  border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.4);
+  border:1px solid rgba(255,255,255,.16);
+}
+.hero-visual img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.68rem 1.25rem;border-radius:99px;
+  font-weight:700;font-size:.94rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid var(--accent-2);outline-offset:2px}
+.btn-primary{background:var(--accent);color:#221806;box-shadow:0 8px 22px rgba(224,163,62,.34)}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+
+/* stats */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:1.3rem 1rem;margin-top:1.6rem;
+}
+.stat{text-align:center}
+.stat b{display:block;font-size:clamp(1.25rem,1rem + .9vw,1.75rem);color:var(--brand-2)}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+
+/* cards */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9c6dd}
+.card p:last-child{margin-bottom:0}
+.tone{color:var(--brand-2);font-weight:700}
+
+/* figure cards with images */
+.fig{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.fig-image{position:relative}
+.fig-image img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.fig:hover .fig-image img{transform:scale(1.06)}
+.chip{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(27,42,74,.88);color:#fff;
+  font-size:.74rem;padding:.22rem .6rem;border-radius:99px;letter-spacing:.05em;
+}
+.fig-backdrop{position:absolute;inset:0;display:grid;place-items:center;background:rgba(16,26,48,.68);opacity:0;transition:opacity .25s;pointer-events:none;color:#fff;font-size:.85rem}
+.fig:hover .fig-backdrop{opacity:1}
+.fig-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.fig-body p{color:var(--ink-2);font-size:.94rem;margin:0}
+.fig-actions{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;background:var(--paper-2);border:1px solid var(--line);
+  color:var(--ink-2);border-radius:99px;padding:.3rem .72rem;font-size:.82rem;cursor:pointer;
+  transition:background .2s,color .2s,border-color .2s;
+}
+.icon-btn:hover{background:#dde5f4;color:var(--brand)}
+.icon-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.icon-btn.on{background:var(--accent);border-color:var(--accent);color:#241a06;font-weight:700}
+.icon-btn.on-save{background:#e6f0ff;border-color:#a9c4ee;color:#1d3a6b;font-weight:700}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.1rem;align-items:center}
+.tag{
+  background:var(--white);border:1px solid var(--line);border-radius:99px;padding:.35rem .9rem;
+  font-size:.85rem;cursor:pointer;color:var(--ink-2);transition:all .2s;
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.tag.on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:var(--white);border:1px solid var(--line);
+  border-radius:99px;padding:.3rem .5rem .3rem 1rem;margin-left:auto;
+}
+.search-box input{border:none;background:transparent;outline:none;font:inherit;color:var(--ink);width:12rem;padding:.25rem 0}
+.search-box input::placeholder{color:#8b97ad}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:99px;padding:.35rem .8rem;font-size:.82rem;cursor:pointer}
+.search-box button:focus-visible{outline:2px solid var(--accent)}
+.empty{display:none;padding:1.6rem;text-align:center;color:var(--ink-2);background:var(--white);border:1px dashed var(--line);border-radius:var(--radius)}
+.empty.show{display:block}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid var(--line)}
+.timeline li{list-style:none;margin-bottom:1.5rem;position:relative}
+.timeline li::before{
+  content:"";position:absolute;left:-1.66rem;top:.55rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px rgba(224,163,62,.2);
+}
+.timeline{padding-left:1.6rem;margin:0}
+.timeline time{font-size:.82rem;color:var(--brand-2);font-weight:700;letter-spacing:.05em}
+.timeline p{margin:.15rem 0 0;color:var(--ink-2)}
+
+/* quote */
+.quote{
+  background:linear-gradient(135deg,#1b2a4a,#2f4b7c);color:#eef2fa;border-radius:20px;
+  padding:clamp(1.6rem,4vw,2.8rem);position:relative;overflow:hidden;
+}
+.quote::after{content:"”";position:absolute;right:1.4rem;top:-.6rem;font-size:8rem;color:rgba(224,163,62,.22);line-height:1}
+.quote blockquote{margin:0;font-size:clamp(1.05rem,1rem + .5vw,1.35rem);line-height:1.8}
+.quote cite{display:block;margin-top:1rem;font-style:normal;font-size:.88rem;color:var(--accent-2);letter-spacing:.06em}
+
+/* faq */
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;font:inherit;font-weight:700;
+  padding:1rem 1.15rem;display:flex;justify-content:space-between;gap:1rem;cursor:pointer;color:var(--ink);
+}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-3px}
+.faq-q .m{color:var(--accent);font-size:1.15rem;line-height:1;transition:transform .25s}
+.faq-item.open .faq-q .m{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{max-height:24rem;padding-bottom:1.05rem}
+
+/* table */
+.table-wrap{overflow-x:auto;background:var(--white);border-radius:var(--radius);border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;min-width:34rem;font-size:.92rem}
+th,td{padding:.8rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:var(--paper-2);color:var(--brand);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f8faff}
+tbody tr:last-child td{border-bottom:none}
+
+/* footer */
+.site-foot{background:#101a30;color:#c6d2e6;padding:3rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-foot h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-foot a:hover{color:var(--accent-2)}
+.site-foot ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.92rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#93a3bd;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* floating */
+.top-btn{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:3rem;height:3rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(20,28,46,.3);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+  z-index:60;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{transform:translateY(-3px)}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.6rem);
+  background:#141c2e;color:#fff;padding:.62rem 1.1rem;border-radius:99px;font-size:.88rem;
+  box-shadow:0 12px 28px rgba(0,0,0,.32);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(16,26,48,.6);display:none;place-items:center;padding:1.2rem;z-index:70}
+.modal.show{display:grid}
+.modal-card{
+  background:var(--white);border-radius:18px;max-width:30rem;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);max-height:86vh;overflow:auto;
+}
+.modal-card h3{margin-top:0}
+.modal-close{margin-left:auto;display:block;background:var(--paper-2);border:1px solid var(--line);border-radius:99px;padding:.3rem .8rem;cursor:pointer;font:inherit}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;
+    background:#16233d;border-radius:0 0 14px 14px;padding:.4rem;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;margin-left:0;
+  }
+  .nav-links.open{max-height:26rem;padding:.5rem}
+  .nav-links a{padding:.7rem .9rem}
+  .g3,.g2{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .foot-grid{grid-template-columns:1fr}
+  .hero{padding-bottom:.4rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-head" id="top">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot"></span>催眠狂想曲-明星篇</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#concept">演出理念</a></li>
+        <li><a href="#scenes">章节亮点</a></li>
+        <li><a href="#cast">明星阵容</a></li>
+        <li><a href="#art">视觉工艺</a></li>
+        <li><a href="#guide">观演指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">沉浸式舞台演出</span>
+        <h1 id="heroTitle">催眠狂想曲-明星篇：在光影之间重写记忆的舞台叙事</h1>
+        <p>《催眠狂想曲-明星篇》把催眠意象、现场音乐与明星表演融为一体，观众不再只是旁观者，而是被光影引导着走入角色记忆的同行者。整场演出以“意识—记忆—回响”三段结构推进，用可触摸的舞台机械、可环绕的声场和随时变化的屏幕纹理，让每一次观看都留下不同的细节印象。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#scenes">查看章节亮点</a>
+          <button class="btn btn-ghost" id="shareTop">分享本页</button>
+          <button class="btn btn-ghost" id="copyTop">复制链接</button>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>3</b><span>叙乐章</span></div>
+          <div class="stat"><b>126</b><span>分钟演出时长</span></div>
+          <div class="stat"><b>8</b><span>位主创明星</span></div>
+          <div class="stat"><b>360°</b><span>环绕声场</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=1000&q=70" alt="催眠狂想曲-明星篇舞台上的光柱与观众席轮廓" loading="eager" width="1000" height="688">
+      </div>
+    </div>
+  </section>
+
+  <!-- CONCEPT -->
+  <section class="sec" id="concept" aria-labelledby="conceptTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">演出理念</span>
+        <h2 id="conceptTitle">为什么用“催眠”来讲明星篇</h2>
+        <p class="lead">《催眠狂想曲-明星篇》并不把催眠当作舞台魔术，而是把它当作一种叙事方法：让一位明星演员在聚光灯下不断与自己的记忆对话，观众则透过光影、声音与移动的舞台结构，参与这场关于选择、回望与自我和解的旅程。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>意识层：舞台即内心</h3>
+          <p>开场的十几分钟由极简的白光与呼吸声构成，舞台地面投影出缓慢流动的波纹。演员独白与低沉的大提琴相互交错，观众会先被带入一种近似“仪式”的安静里。这种安静并非停顿，而是让注意力收拢，为之后的情绪爆点留出空间。</p>
+        </article>
+        <article class="card">
+          <h3>记忆层：明星的回放</h3>
+          <p>中段以碎片的记忆场景为核心，屏幕出现旧影像质感的画面，演员在不同场景之间快速切换，舞台上可升降的台面承载着场景的更替。明星的个人特质在这段被放大：既是表演者，也是记忆的持有者，观众最容易在此处看到情绪的起伏。</p>
+        </article>
+        <article class="card">
+          <h3>回响层：集体共鸣</h3>
+          <p>末段回到观众席，环绕声场把合唱声推到四面，灯光由冷转暖，形成收束感。结尾没有明确答案，而是留下一段可以反复回想的余韵。这种开放式处理让《催眠狂想曲-明星篇》更适合二刷，因为不同位置的观看体验确实会有差异。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENES -->
+  <section class="sec" id="scenes" style="background:var(--paper-2)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">章节亮点</span>
+        <h2>章节亮点与主题标签筛选</h2>
+        <p class="lead">每一条亮点卡片都可以按主题筛选或关键词检索。鼠标悬停可查看该章节的一句话提示，卡片内的点赞与收藏会即时反馈，方便观众提前标记自己最想看的段落。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="tag on" data-filter="all">全部</button>
+        <button class="tag" data-filter="light">光影</button>
+        <button class="tag" data-filter="music">音乐</button>
+        <button class="tag" data-filter="actor">表演</button>
+        <button class="tag" data-filter="space">空间</button>
+        <div class="search-box">
+          <label for="sceneSearch" class="sr-only" style="position:absolute;left:-9999px">搜索章节</label>
+          <input id="sceneSearch" type="search" placeholder="搜索章节或关键词">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+      <p id="searchHint" style="color:var(--brand-2);font-size:.88rem;margin-top:-.4rem" aria-live="polite"></p>
+
+      <div class="grid g3" id="sceneGrid">
+
+        <article class="fig" data-tags="light space" data-keywords="白光 波纹 开场 意识">
+          <div class="fig-image">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=70" alt="《催眠狂想曲-明星篇》开场白光扫过舞台的地面投影" loading="lazy" width="800" height="500">
+            <span class="chip">第一乐章</span>
+            <span class="fig-backdrop">白光与呼吸声构成的收拢时刻</span>
+          </div>
+          <div class="fig-body">
+            <h3>开场·白潮</h3>
+            <p>以声压渐强的低频铺底，灯光由观众席后方缓缓推进，舞台边缘的雾机把光柱切成可辨认的层次。这里是整场演出中秩序感最强的一段，也是《催眠狂想曲-明星篇》最容易被记住的开篇画面。</p>
+            <div class="fig-actions">
+              <button class="icon-btn like-btn" data-base="86">♡ 86</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="fig" data-tags="actor music" data-keywords="独白 记忆 影像 明星">
+          <div class="fig-image">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=800&q=70" alt="主演在《催眠狂想曲-明星篇》中对着旧影像独白的舞台瞬间" loading="lazy" width="800" height="500">
+            <span class="chip">第二乐章</span>
+            <span class="fig-backdrop">旧影像质感的记忆碎片快速闪回</span>
+          </div>
+          <div class="fig-body">
+            <h3>记忆·回放</h3>
+            <p>屏幕铺满低饱和度的旧影像，演员在两块移动景片之间穿行。灯光师刻意压低面部侧光，让表情在明暗之间被“读”出来。这一段是明星表演最集中的部分，也是观众讨论度最高的段落。</p>
+            <div class="fig-actions">
+              <button class="icon-btn like-btn" data-base="142">♡ 142</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="fig" data-tags="music" data-keywords="合唱 环绕声 声场 现场">
+          <div class="fig-image">
+            <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?auto=format&fit=crop&w=800&q=70" alt="环绕声场中合唱声从四面推向观众席的现场画面" loading="lazy" width="800" height="500">
+            <span class="chip">第三乐章</span>
+            <span class="fig-backdrop">合唱声由四面推回观众席</span>
+          </div>
+          <div class="fig-body">
+            <h3>回响·合唱</h3>
+            <p>声音设计把主唱、和声与现场环境音分层处理，座椅两侧的补声音箱在中高频上做轻微延时，形成被包裹的空间感。这一段适合安静地听完，也适合在返场时一起跟唱。</p>
+            <div class="fig-actions">
+              <button class="icon-btn like-btn" data-base="98">♡ 98</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="fig" data-tags="space light" data-keywords="升降台 机械 景片 空间">
+          <div class="fig-image">
+            <img src="https://images.unsplash.com/photo-1503095396549-807759245b35?auto=format&fit=crop&w=800&q=70" alt="可升降舞台台面与移动景片构成的立体空间结构" loading="lazy" width="800" height="500">
+            <span class="chip">空间设计</span>
+            <span class="fig-backdrop">升降台面把平面舞台切成多层</span>
+          </div>
+          <div class="fig-body">
+            <h3>立体·升降台</h3>
+            <p>三组可升降台面在演出中承担场景切换，最高处可形成约一米二的高差。演员在山脊般的台面上行走，观众视线自然被引导向上，舞台的纵向空间因此被打开。</p>
+            <div class="fig-actions">
+              <button class="icon-btn like-btn" data-base="61">♡ 61</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="fig" data-tags="actor light" data-keywords="群演 光影 段落 情绪">
+          <div class="fig-image">
+            <img src="https://images.unsplash.com/photo-1514306191717-452ec28c7814?auto=format&fit=crop&w=800&q=70" alt="群演在侧逆光中形成剪影的舞台段落" loading="lazy" width="800" height="500">
+            <span class="chip">群像段落</span>
+            <span class="fig-backdrop">侧逆光把群演压成一组剪影</span>
+          </div>
+          <div class="fig-body">
+            <h3>群像·剪影</h3>
+            <p>六位群演在侧逆光中形成流动的剪影，走位与节拍同步。他们不带台词，却承担了情绪推进的功能，让主演的独白不至于落空。这是《催眠狂想曲-明星篇》调度上最讲究的一段。</p>
+            <div class="fig-actions">
+              <button class="icon-btn like-btn" data-base="73">♡ 73</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="fig" data-tags="music light" data-keywords="返场 谢幕 灯光 温暖">
+          <div class="fig-image">
+            <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=800&q=70" alt="返场时段暖色灯光照亮全场的谢幕画面" loading="lazy" width="800" height="500">
+            <span class="chip">谢幕</span>
+            <span class="fig-backdrop">暖色灯光与全场掌声一起收尾</span>
+          </div>
+          <div class="fig-body">
+            <h3>谢幕·暖光</h3>
+            <p>灯光由冷蓝整体转为琥珀色，主创依次上场。谢幕的配乐选用了一段节奏较慢的变奏，让情绪平稳落地。观众常在这一刻自发打开手机灯光，形成另一层临时的“星海”。</p>
+            <div class="fig-actions">
+              <button class="icon-btn like-btn" data-base="118">♡ 118</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty" id="emptyState">没有找到匹配的章节，试试“光影”“音乐”或“表演”等其他关键词。</div>
+    </div>
+  </section>
+
+  <!-- CAST -->
+  <section class="sec" id="cast" aria-labelledby="castTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">明星阵容</span>
+        <h2 id="castTitle">八位主创明星如何共同完成一场演出</h2>
+        <p class="lead">《催眠狂想曲-明星篇》的阵容并非简单叠加，而是按“声音—身体—视觉”三条线来配置。以下介绍阵容构成与各角色的功能，点击可展开更详细的创作信息。</p>
+      </div>
+
+      <div class="grid g2">
+        <article class="card">
+          <h3>领衔主演｜沈亦舟</h3>
+          <p>负责情绪主轴与独白段落，舞台经验以话剧与音乐剧为主。在《催眠狂想曲-明星篇》中，他同时承担与观众席的直接对话，把守全场节奏的呼吸点。</p>
+          <button class="icon-btn" data-role="沈亦舟" data-detail="沈亦舟在排练阶段提出减少台词的方案，把两段独白改写为近似耳语的处理。他认为催眠的意象来自相信，观众需要自己补足画面，而不是被反复解释。这一调整最终成为记忆段落的标志性设计。">查看作者信息</button>
+        </article>
+        <article class="card">
+          <h3>现场演唱｜林知遥</h3>
+          <p>负责主题曲与三段变奏的演唱，音域与现场稳定度是选角时的核心标准。她的处理偏向克制，把高音留在回响段落，让前半场保持悬而未决的张力。</p>
+          <button class="icon-btn" data-role="林知遥" data-detail="林知遥与声音设计团队一起测试了三个不同混响时间，最终选择中频偏干的设定，使演唱在环绕声场中依然保持清晰的字头。她也在排练时重新分配了和声进入的位置。">查看作者信息</button>
+        </article>
+        <article class="card">
+          <h3>舞蹈指导｜陆清和</h3>
+          <p>负责群演调度与节奏对应，把六位群演的走位做成可复用的模块。演出中段几次快速换景，依靠的就是这些模块在不同方向上的组合。</p>
+          <button class="icon-btn" data-role="陆清和" data-detail="陆清和把走位看成一种“视觉的呼吸”，强调群演之间的间距变化比动作幅度更重要。他要求所有群演在侧逆光下练习剪影，以确保轮廓在观众视野中保持可辨识。">查看作者信息</button>
+        </article>
+        <article class="card">
+          <h3>灯光设计｜苏芮</h3>
+          <p>以冷蓝与琥珀双色系构建整体色彩基调，用光柱的角度控制视线。她坚持不给主演正面平光，但会在关键独白处给出一束斜切的高位光。</p>
+          <button class="icon-btn" data-role="苏芮" data-detail="苏芮在《催眠狂想曲-明星篇》中把舞台划分为九个光区，每个光区有独立的色温和照度设定。她强调光的松紧关系，认为过亮的画面会削弱观众对影子的感受。">查看作者信息</button>
+        </article>
+        <article class="card">
+          <h3>声音设计｜闻亦然</h3>
+          <p>负责环绕声场与低频音层。开场低频的处理是关键，既要让观众感觉到声压，又不能盖住独白的字音。</p>
+          <button class="icon-btn" data-role="闻亦然" data-detail="闻亦然把座椅两侧的补声设置为极短延时，让声音形成包围但不空洞。他还为舞台机械的运转声单独设计了均衡，使机械声与音乐在频段上不打架。">查看作者信息</button>
+        </article>
+        <article class="card">
+          <h3>舞美设计｜顾南川</h3>
+          <p>可升降台面与移动景片的组合出自他的手稿。舞台结构在尽量轻量的前提下，保留了足够的变化空间。</p>
+          <button class="icon-btn" data-role="顾南川" data-detail="顾南川把舞台看作一台可以翻转的记忆装置，升降台不只是布景，也承担了叙事功能。他在结构安全与快速换景之间做了多轮调整，最终压缩到三组台面。">查看作者信息</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ART -->
+  <section class="sec" id="art" style="background:var(--paper-2)" aria-labelledby="artTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">视觉工艺</span>
+        <h2 id="artTitle">色彩、影像与服装的三个尺度</h2>
+        <p class="lead">从远看是色块的流动，从近看是影像的颗粒，再近一步则是服装上的缝线与手作细节。《催眠狂想曲-明星篇》在三个尺度上都做了统一的视觉语言。</p>
+      </div>
+
+      <div class="grid g2">
+        <div>
+          <h3>色彩系统</h3>
+          <p>主色使用冷蓝与琥珀双色，二者在色相环上接近互补，因此无论以何者为主，画面都能保持清晰的层次。冷蓝负责前半场的理性与悬疑，琥珀负责后半场的温度与回望。中性色选择带蓝灰倾向的深色，避免纯黑在暗场中丢失结构。</p>
+          <p>色彩在演出中不是被切分的，而是被渐变的。灯光师用一条可编程的变化曲线控制色温，让观众很难指出“颜色变了”的确切时刻，但会在结束后记得整场的光线是从冷走向暖的。</p>
+          <h3>影像质感</h3>
+          <p>屏幕素材刻意保留颗粒与轻微抖动，模拟旧胶片的手感。影像与舞台之间不是“背景与前景”的关系，而是彼此补充：屏幕给情绪提供线索，舞台给表达提供身体。</p>
+          <h3>服装细节</h3>
+          <p>主演的三套服装分别对应意识、记忆、回响三个段落，剪裁从挺括趋向柔软。面料选择上兼顾了灯光下的反光表现，避免过亮的高饱和色抢走面部的注意力。</p>
+        </div>
+        <div class="card" style="padding:1rem">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="《催眠狂想曲-明星篇》的色彩与影像质感概念画面" loading="lazy" width="900" height="600" style="border-radius:10px;aspect-ratio:3/2;object-fit:cover" >
+          <p style="margin-top:.9rem;color:var(--ink-2);font-size:.9rem">概念图像：冷蓝与琥珀的高对比关系，是《催眠狂想曲-明星篇》全场的色彩基调。</p>
+        </div>
+      </div>
+
+      <div class="quote" style="margin-top:2.2rem">
+        <blockquote>“我们不想替观众解释催眠是什么，只想让光慢下来，让人愿意多停留一会儿。”</blockquote>
+        <cite>—— 《催眠狂想曲-明星篇》创作札记</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="sec" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">动态</span>
+        <h2 id="newsTitle">近期排期与创作进展</h2>
+        <p class="lead">以下为《催眠狂想曲-明星篇》近期的公开动态、排练进展与观演相关信息，供观众提前安排行程。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-11-26">2026年11月26日</time>
+          <p>完成第三轮技术合成，重点调整了开场低频与独白频段的平衡，观众席前三排的听感被重新校准。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-14">2026年11月14日</time>
+          <p>发布本章篇的视觉概念图，确认冷蓝与琥珀的最终配比。舞美团队同时公布了升降台面的运行参数。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-30">2026年10月30日</time>
+          <p>主演与声音设计团队完成首轮声场测试，环绕声的延时参数确定，并将补声音箱移至座椅两侧。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-12">2026年10月12日</time>
+          <p>《催眠狂想曲-明星篇》启动首演筹备，公开招募群演并进行为期六周的走位模块训练。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section class="sec" id="guide" style="background:var(--paper-2)" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">观演指南</span>
+        <h2 id="guideTitle">不同座位的体验差异</h2>
+        <p class="lead">《催眠狂想曲-明星篇》的声场与灯光都按场馆结构设计，座位区域确实会带来不同的观看侧重。以下对比可作为购票参考。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>座位区域</th><th>视觉优势</th><th>听感特点</th><th>适合人群</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>前排中央</td><td>可清晰看到表演细节与服装缝线</td><td>低频包围感强，独白字音清晰</td><td>关注表演细节的观众</td></tr>
+            <tr><td>中区偏左</td><td>灯光侧切角度最佳，剪影层次明显</td><td>环绕声左右平衡，合唱清晰</td><td>喜欢光影效果的观众</td></tr>
+            <tr><td>中区偏右</td><td>屏幕影像完整度最高</td><td>高音略突出，适合听演唱</td><td>偏好音乐段落的观众</td></tr>
+            <tr><td>后排楼座</td><td>可看到整体舞台结构与群演调度</td><td>空间感明显，细节稍弱</td><td>首次观看的观众</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="grid g3" style="margin-top:1.6rem">
+        <article class="card">
+          <h3>入场提示</h3>
+          <p>建议提前四十分钟到场，完成安检与入座。演出开始后入口会暂时关闭，迟到观众需在指定间隔等候引导入场，避免影响安静段落。</p>
+        </article>
+        <article class="card">
+          <h3>演出中注意</h3>
+          <p>全场包含强光与低频段落，对光线敏感或心脏不适的观众请提前告知工作人员。演出过程中不建议使用闪光灯，闪光会干扰舞台上的光影节奏。</p>
+        </article>
+        <article class="card">
+          <h3>返场与散场</h3>
+          <p>谢幕段落结束后视现场氛围安排变奏返场，建议保留座位等待片刻。散场通道按分区放行，请跟随后排观众依次离场。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap" style="max-width:860px">
+      <div class="sec-head">
+        <span class="eyebrow">常见问答</span>
+        <h2 id="faqTitle">关于《催眠狂想曲-明星篇》的常见问题</h2>
+        <p class="lead">点击问题即可展开答案。若仍有疑问，可通过页脚的联系渠道反馈。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>没有看过前作，能直接看《催眠狂想曲-明星篇》吗？</span><span class="m">＋</span></button>
+          <div class="faq-a"><p>可以。本章篇采用独立叙事结构，三个乐章的线索是完整的，不需要前作知识作为前提。前作中出现过的几个意象会在本场以新的方式出现，但都被处理成可以独立理解的视觉符号，不会造成理解障碍。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>演出中的“催眠”会真的影响观众吗？</span><span class="m">＋</span></button>
+          <div class="faq-a"><p>不会。这里的催眠是叙事隐喻，来自舞台灯光的节奏变化、低频声场的包裹感以及演员的语言引导。它是一种让注意力集中的剧场手段，不涉及任何真实的心理干预，观众全程保持清醒，可以随时离席。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>明星阵容会每场都一样吗？</span><span class="m">＋</span></button>
+          <div class="faq-a"><p>领衔主演与现场演唱固定出勤，群演与部分技术岗位会根据排期轮换。轮换不改变走位模块和灯光提示，因此不同场次的主要视觉体验保持一致，细微差别集中在群演的间距与节奏把握上。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>适合带孩子一起看吗？</span><span class="m">＋</span></button>
+          <div class="faq-a"><p>演出包含较强低频与明暗快速切换，建议十二岁以上观众观看。带儿童入场时请选择中后排座位，并提前向工作人员说明，以便安排在便于中途离场的通道附近。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>现场可以拍照或录像吗？</span><span class="m">＋</span></button>
+          <div class="faq-a"><p>谢幕阶段允许不使用闪光灯的拍照，演出进行中请保持手机静音并收好设备。影像与灯光节奏较密，屏幕亮光会干扰周围观众的观看体验，也会影响舞台对光线的判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false"><span>如何获取最新的排期信息？</span><span class="m">＋</span></button>
+          <div class="faq-a"><p>请关注本页“近期排期与创作进展”板块，排期调整会在此处第一时间更新。也可将本页收藏，方便随时回看章节亮点与座位建议。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>催眠狂想曲-明星篇</h4>
+        <p style="font-size:.92rem;max-width:40ch">以催眠为叙事方法、以明星表演为情感支点的沉浸式舞台演出。冷蓝与琥珀的双色光影，三段式的意识旅程，留给观众可以反复回想的余韵。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#concept">演出理念</a></li>
+          <li><a href="#scenes">章节亮点</a></li>
+          <li><a href="#cast">明星阵容</a></li>
+          <li><a href="#art">视觉工艺</a></li>
+          <li><a href="#guide">观演指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>观演与反馈</h4>
+        <ul>
+          <li>演出时长：约126分钟（含中场）</li>
+          <li>建议入场：开场前40分钟</li>
+          <li>适合年龄：12岁以上</li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 催眠狂想曲-明星篇 · 保留所有权利</span>
+      <span>舞台视觉 · 明星阵容 · 剧情解析 · 沉浸式光影体验</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <button class="modal-close" id="modalClose" type="button">关闭</button>
+    <h3 id="modalTitle">创作信息</h3>
+    <p id="modalBody"></p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"#website",
+      "name":"催眠狂想曲-明星篇",
+      "url":"https://example.com/",
+      "inLanguage":"zh-CN",
+      "description":"沉浸式舞台演出《催眠狂想曲-明星篇》官方网站，包含章节亮点、明星阵容、视觉工艺与观演指南。"
+    },
+    {
+      "@type":"PerformingGroup",
+      "@id":"#brand",
+      "name":"催眠狂想曲-明星篇",
+      "description":"以催眠意象为核心叙事的明星舞台演出，融合光影、环绕声场与明星表演。",
+      "genre":["沉浸式舞台演出","音乐剧","视觉剧场"]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url; ta.style.position='fixed'; ta.style.opacity='0';
+      document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyTop').addEventListener('click', copyLink);
+
+  /* 分享 */
+  function sharePage(){
+    if(navigator.share){
+      navigator.share({title:document.title, text:'《催眠狂想曲-明星篇》舞台视觉与剧情解析', url:location.href})
+        .then(function(){ showToast('已唤起分享'); })
+        .catch(function(){ showToast('已取消分享'); });
+    }else{
+      showToast('已生成分享提示，可复制当前链接发给好友');
+    }
+  }
+  document.getElementById('shareTop').addEventListener('click', sharePage);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-base'), 10) || 0;
+      var on = btn.classList.toggle('on');
+      if(on){
+        btn.textContent = '♥ ' + (base + 1);
+        btn.setAttribute('aria-label','已点赞');
+      }else{
+        btn.textContent = '♡ ' + base;
+        btn.setAttribute('aria-label','未点赞');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on-save');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      if(on){ showToast('已加入收藏，稍后可在本页回看'); }
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var tags = document.querySelectorAll('.tag');
+  var figs = Array.prototype.slice.call(document.querySelectorAll('#sceneGrid .fig'));
+  var searchInput = document.getElementById('sceneSearch');
+  var searchHint = document.getElementById('searchHint');
+  var emptyState = document.getElementById('emptyState');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    figs.forEach(function(fig){
+      var f = (fig.getAttribute('data-tags') || '').split(' ');
+      var kw = (fig.getAttribute('data-keywords') || '').toLowerCase();
+      var text = fig.textContent.toLowerCase() + ' ' + kw;
+      var matchFilter = (activeFilter === 'all') || f.indexOf(activeFilter) > -1;
+      var matchSearch = (q === '') || (text.indexOf(q) > -1);
+      var show = matchFilter && matchSearch;
+      fig.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    emptyState.classList.toggle('show', visible === 0);
+    if(q !== ''){
+      searchHint.textContent = visible > 0
+        ? '已筛选出 ' + visible + ' 个与“' + searchInput.value.trim() + '”相关的章节。'
+        : '未找到与“' + searchInput.value.trim() + '”相关的章节。';
+    }else{
+      searchHint.textContent = '';
+    }
+  }
+
+  tags.forEach(function(tag){
+    tag.addEventListener('click', function(){
+      tags.forEach(function(t){ t.classList.remove('on'); });
+      tag.classList.add('on');
+      activeFilter = tag.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    if(searchInput.value.trim() === ''){ showToast('请输入要搜索的关键词'); }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 弹窗 */
+  var modal = document.getElementById('modal');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var lastFocus = null;
+
+  document.querySelectorAll('[data-role]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      lastFocus = btn;
+      modalTitle.textContent = btn.getAttribute('data-role') + ' · 创作信息';
+      modalBody.textContent = btn.getAttribute('data-detail');
+      modal.classList.add('show');
+      document.getElementById('modalClose').focus();
+    });
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('show');
+    if(lastFocus){ lastFocus.focus(); }
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){
+      modal.classList.remove('show');
+      if(lastFocus){ lastFocus.focus(); }
+    }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')){
+      modal.classList.remove('show');
+      if(lastFocus){ lastFocus.focus(); }
+    }
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ topBtn.classList.add('show'); }
+    else{ topBtn.classList.remove('show'); }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navAnchors = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = '#' + entry.target.id;
+          navAnchors.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
